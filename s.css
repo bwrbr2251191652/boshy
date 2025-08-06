@@ -1,0 +1,56 @@
+*{
+	margin: 0;
+	padding: 0;
+	font-family: monospace;
+	image-rendering: pixelated;
+	user-select: none;
+}
+body{
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #000000;
+	color: #c0c0c0;
+}
+#titleScreen{
+	display: flex;
+	flex-direction: column;
+	height: 240px;
+	width: 480px;
+	justify-content: center;
+	text-align: center;
+	background-color: #181818;
+}
+#startBtn:hover, .selected{
+	background-color: #181800;
+	color: #ffd700;
+}
+#area{
+	display: none;
+	height: 240px;
+	width: 480px;
+	position: relative;
+	overflow: hidden;
+	background-color: #181800;
+}
+#boshy{
+	position: absolute;
+	bottom: 0;
+}
+#statsScreen{
+	display: none;
+	height: 240px;
+	width: 480px;
+	background-color: #181818;
+}
+#names{
+	text-align: right;
+	width: 50%;
+	padding-right: 0.5em;
+}
+#values{
+	text-align: left;
+	width: 50%;
+	color: #ffd700;
+}
